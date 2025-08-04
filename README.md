@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # etl-pipeline-project
 
 ## CSV ETL Pipeline (CLI-based)
@@ -79,3 +80,6 @@ git clone
 create venv and instlal depenscies using requirment.txt
 
 create .env file
+=======
+# etl-pipeline-gui
+>>>>>>> aab546d0542b2612ed950a0b4b5b594538c289ab
